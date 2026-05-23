@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Ensamble</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/ensambla.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Exo+2:wght@700;800;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="simulador-page">
+
+
+<header>
+           <div class="izquierda">
+
+            <img src="Img/LOGO.png" class="logo">
+
+            <div class="texto">
+                <h1 class="titulo">Mundo</h1>        
+                <h1 class="titulo">Ensamble</h1>           
+            </div>
+
+        </div>
+
+        <nav class="menu">
+             <ul>
+                <li><a href="Home.html">Home</a></li>
+      <li><a href="Componentes-de-una-pc.html">Componentes</a></li>
+      <li><a href="ensambla.html">Ensambla</a></li>
+      <li><a href="contacto.html">TechBot</a></li>
+             </ul>            
+        </nav>
+
+    </header>
+
+
+<div id="overlay-nombre">
+  <div class="nombre-card">
+    <div class="nombre-emoji">🖥️</div>
+    <h2>¡Bienvenido al Simulador!</h2>
+    <p>Antes de empezar, ¿cómo te llamas?</p>
+    <input type="text" id="input-nombre" placeholder="Escribe tu nombre aquí..." maxlength="30">
+    <button id="btn-comenzar">¡Empezar a ensamblar! 🚀</button>
+  </div>
+</div>
+
+
+<main>
+
+  <h2>Simulador de Ensamble</h2>
+  <p id="paso-texto">Paso 1: Coloca la placa base en el chasis</p>
+  <div id="mensaje"></div>
+
+  <div class="score-reset-row">
+    <p id="score">Puntos: 0</p>
+    <button id="btn-reset">🔄 Reiniciar</button>
+  </div>
+
+  <div class="contenedor">
+
+   
+    <div class="zona-pc" id="zona-pc">
+      <img src="img/case.png" id="case" alt="Chasis">
+      <div id="pc-base"></div>
+      <div class="guia" id="guia-cpu"></div>
+      <div class="guia" id="guia-cooler"></div>
+      <div class="guia" id="guia-ram"></div>
+      <div class="guia" id="guia-gpu"></div>
+      <div class="guia" id="guia-ssd"></div>
+      <div class="guia" id="guia-psu"></div>
+    </div>
+
+    
+    <div class="piezas">
+      <p class="piezas-titulo">🧩 Piezas disponibles</p>
+      <img src="img/board.png"  draggable="true" id="board"  alt="Placa Base">
+      <img src="img/cpu.png"    draggable="true" id="cpu"    alt="CPU">
+      <img src="img/cooler.png" draggable="true" id="cooler" alt="Disipador">
+      <img src="img/ram.png"    draggable="true" id="ram"    alt="RAM">
+      <img src="img/gpu.png"    draggable="true" id="gpu"    alt="GPU">
+      <img src="img/ssd.png"    draggable="true" id="ssd"    alt="SSD M.2">
+      <img src="img/psu.png"    draggable="true" id="psu"    alt="Fuente de Poder">
+    </div>
+
+  </div>
+</main>
+
+
+<div id="overlay-victoria">
+  <div class="victoria-card">
+
+    
+    <div id="premio-zona" style="display:none">
+      <div class="medalla-animada">🏆</div>
+      <div class="titulo-ganado">Técnico Junior en PC</div>
+    </div>
+
+    <h2 id="resultado-titulo"></h2>
+    <p id="resultado-msg"></p>
+
+    <p class="victoria-score">
+      Puntaje: <span id="score-final">0</span> / 700 pts
+    </p>
+
+   
+    <button id="btn-certificado" style="display:none">
+      📄 Descargar mi Certificado
+    </button>
+
+    <button id="btn-volver">🔄 Volver a intentar</button>
+
+  </div>
+</div>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <img src="img/LOGO.png" alt="Logo Mundo Ensamble" class="footer-logo">
+
+    <div class="footer-col">
+      <h3>Mundo Ensamble</h3>
+      <p>Aprende a armar tu PC paso a paso</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>MENÚ</h3>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Componentes-de-una-pc.html">Componentes</a></li>
+        <li><a href="ensambla.html">Ensambla</a></li>
+        <li><a href="contacto.html">TechBot</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>UBICACIÓN</h3>
+      <p>Cali, Colombia</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>CONTACTO</h3>
+      <p>xiomara.mosquera2217@gmail.com</p>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="javaScript/simulador.js"></script>
+</body>
+</html>

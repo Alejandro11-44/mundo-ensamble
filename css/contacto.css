@@ -1,0 +1,242 @@
+body {
+ font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle, #1a1a1a, #000);
+  color: white;
+  min-height: 100vh;
+}
+
+
+.contacta-page::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(#18bff722 1px, transparent 1px),
+    linear-gradient(90deg, #07cdf022 1px, transparent 1px);
+  background-size: 40px 40px;
+  z-index: -1;
+}
+
+
+.titulo-pagina {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 28px;
+  color: white;
+}
+
+.descripcion {
+  text-align: center;
+  color: #aaa;
+  margin-bottom: 6px;
+}
+
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 440px;
+  margin: 20px auto 0;
+  background: #111;
+  padding: 12px 16px;
+  border-radius: 12px 12px 0 0;
+  border: 1px solid #222;
+  border-bottom: none;
+}
+
+.chat-header img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #00bfff;
+}
+
+.chat-header h3 {
+  margin: 0;
+  font-size: 15px;
+  color: white;
+}
+
+.chat-header span {
+  font-size: 12px;
+  color: #00ff88;
+}
+
+
+.chat-container {
+  width: 440px;
+  height: 540px;
+  margin: 0 auto 30px;
+  background: rgba(15, 15, 20, 0.92);
+  backdrop-filter: blur(10px);
+  border-radius: 0 0 12px 12px;
+  border: 1px solid #222;
+  border-top: none;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0,191,255,0.15);
+}
+
+
+#chat-box {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #333 transparent;
+}
+
+#chat-box::-webkit-scrollbar { width: 5px; }
+#chat-box::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+
+
+.mensaje {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  animation: aparecer 0.3s ease;
+}
+
+.bot  { align-self: flex-start; }
+.user { flex-direction: row-reverse; align-self: flex-end; }
+
+.contenido {
+  background: #1e1e2e;
+  border: 1px solid #2a2a3e;
+  padding: 10px 14px;
+  border-radius: 12px;
+  max-width: 78%;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.user-contenido {
+  background: #00bfff;
+  border-color: #00bfff;
+  color: #000;
+  font-weight: 500;
+}
+
+
+.nombre-chat {
+  font-size: 11px;
+  color: #00bfff;
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.user-contenido .nombre-chat {
+  color: #004d66;
+}
+
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #00bfff;
+  flex-shrink: 0;
+}
+
+
+.typing {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #666;
+  font-style: italic;
+  font-size: 13px;
+  background: transparent !important;
+  border: none !important;
+}
+
+
+.opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px 16px 8px;
+}
+
+.opciones button {
+  background: #12121f;
+  border: 1px solid #00bfff;
+  color: #00bfff;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+
+.opciones button:hover {
+  background: #00bfff;
+  color: #000;
+  transform: scale(1.03);
+}
+
+
+.btn-volver-menu {
+  border-color: #00ff88 !important;
+  color: #00ff88 !important;
+}
+
+.btn-volver-menu:hover {
+  background: #00ff88 !important;
+  color: #000 !important;
+}
+
+
+.input-area {
+  display: flex;
+  border-top: 1px solid #222;
+  background: #0a0a12;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px 14px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+}
+
+.input-area input::placeholder { color: #555; }
+.input-area input:focus { outline: none; }
+
+.input-area button {
+  padding: 12px 18px;
+  background: #00bfff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.input-area button:hover { background: #0099cc; }
+
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+
+@media (max-width: 768px) {
+  .chat-container,
+  .chat-header {
+    width: 95%;
+  }
+}
